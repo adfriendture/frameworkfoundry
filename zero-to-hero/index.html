@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahjongg: Zero to Hero — Framework Foundry</title>
+  <meta name="description" content="Learn American Mah Jongg from zero, then practice with a coach. Support and information." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080a0c; --surface: #0d1117; --grid: rgba(255,255,255,0.04); --border: rgba(255,255,255,0.08);
+      --forge: #ff6b2b; --steel: #8ba3b8; --white: #e8edf2; --muted: #6b7c8c; --jade: #2f9e77;
+    }
+    html { font-size: 16px; }
+    body { font-family: 'IBM Plex Sans', sans-serif; background: var(--bg); color: var(--white); min-height: 100vh; line-height: 1.65; }
+    body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+      background-size: 60px 60px; }
+    nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between;
+      padding: 1.1rem 1.5rem; border-bottom: 1px solid var(--border); background: rgba(8,10,12,0.9); backdrop-filter: blur(12px); }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo-mark { width: 26px; height: 26px; background: var(--forge); clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); }
+    .nav-logo-text { font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; letter-spacing: 0.1em; color: var(--white); }
+    .nav-tag { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted); letter-spacing: 0.1em; }
+    main { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+    .kicker { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--forge); margin-bottom: 1rem; }
+    h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(3rem, 9vw, 5rem); line-height: 0.98; letter-spacing: 0.02em; margin-bottom: 1.25rem; }
+    h2 { font-family: 'Bebas Neue', sans-serif; font-size: 1.7rem; letter-spacing: 0.06em; margin: 2.5rem 0 0.75rem; color: var(--white); }
+    p, li { color: var(--steel); font-weight: 300; font-size: 1.02rem; }
+    p + p { margin-top: 0.9rem; }
+    ul { padding-left: 1.2rem; margin-top: 0.5rem; }
+    li { margin: 0.45rem 0; }
+    strong { color: var(--white); font-weight: 500; }
+    a { color: var(--forge); }
+    .lead { font-size: 1.15rem; color: var(--white); font-weight: 300; }
+    .card { border: 1px solid var(--border); background: var(--surface); padding: 1.25rem 1.4rem; margin-top: 1rem; }
+    .date { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted); margin-bottom: 2rem; }
+    footer { position: relative; z-index: 1; border-top: 1px solid var(--border); padding: 1.5rem; }
+    .footer-inner { max-width: 760px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; justify-content: space-between;
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted); }
+    .footer-inner a { color: var(--steel); text-decoration: none; margin-right: 1.25rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="/">
+      <div class="nav-logo-mark"></div>
+      <span class="nav-logo-text">Framework Foundry</span>
+    </a>
+    <span class="nav-tag">MAHJONGG: ZERO TO HERO</span>
+  </nav>
+  <main>
+    <p class="kicker">iPhone and iPad</p>
+    <h1>Mahjongg:<br>Zero to Hero</h1>
+    <p class="lead">Learn American Mah Jongg from your very first tile, then practice against three computer players with a coach that explains every decision.</p>
+    <h2>What's in it</h2>
+    <ul>
+      <li><strong>Learn.</strong> 17 short lessons in three levels, each with a quick quiz.</li>
+      <li><strong>Practice.</strong> Full games with the Charleston, calls, Joker swaps and scoring. A coach points out the moments that decide games, and every decision is graded.</li>
+      <li><strong>At a real table.</strong> Enter your tiles and get advice on what to keep, pass and throw.</li>
+      <li><strong>Make it yours.</strong> Painted tile sets, achievements and a Game Center leaderboard.</li>
+    </ul>
+    <p style="margin-top:1rem">No ads, no account and no tracking. The app comes with a practice card of original hands written for learning; it does not include any league's official card.</p>
+    <h2>Support</h2>
+    <div class="card">
+      <p>Questions, problems or ideas: <a href="mailto:hello@frameworkfoundry.com">hello@frameworkfoundry.com</a>. We read everything.</p>
+    </div>
+    <h2>Common questions</h2>
+    <ul>
+      <li><strong>I bought Practice mode and it's locked again.</strong> Open Settings in the app (the gear on the Home screen) and tap Restore Purchases. Use the same Apple Account you bought it with.</li>
+      <li><strong>Can I use this year's card?</strong> Yes: open Settings, then Rule card, tap Add a Hand and type in the hands from your own card. The Coach tab then works with them, and you can choose your card for Practice games on the Practice tab.</li>
+      <li><strong>How do I turn the music or sounds off?</strong> Settings in the app, under Sound.</li>
+      <li><strong>How do I get a refund?</strong> Purchases are handled by Apple: visit <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+    </ul>
+    <h2>Privacy</h2>
+    <p>The app collects nothing. <a href="/zero-to-hero/privacy.html">Read the privacy policy</a>.</p>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 Framework Foundry LLC · All rights reserved</span>
+      <span><a href="/zero-to-hero/">Zero to Hero</a><a href="/zero-to-hero/privacy.html">Privacy Policy</a><a href="mailto:hello@frameworkfoundry.com">Contact</a></span>
+    </div>
+  </footer>
+</body>
+</html>
